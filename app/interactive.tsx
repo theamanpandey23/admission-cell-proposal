@@ -23,10 +23,9 @@ export function Logo({navbar=false}:{navbar?:boolean}){
  return <a href="#home" className="brand" aria-label="Wizard-Tech Admission Cell home">
  {navbar ? (
   <Image src="/images/admission-cell-navbar.png" alt="Wizard-Tech Admission Cell" width={1600} height={290} unoptimized loading="eager" className="min-[1101px]:-translate-x-[14px]" style={{width:"min(214px, calc(92vw - 136px))",height:"auto"}}/>
- ) : (<>
- <svg viewBox="0 0 58 48" width="52" aria-hidden="true"><path fill="#ffc400" d="M0 15 31 3l26 10-30 11zM11 21v12l4 2V22zM3 18v15l-2 6h6l-2-6V19z"/><path fill="white" d="m16 23 8 3 1 8 6-9 5-2 1 9 8-12 7-3-14 24-6 2-1-10-7 11-5-2z"/></svg>
- <span>Wizard-Tech<strong>Admission <em>Cell</em></strong></span>
- </>)}</a>
+ ) : (
+  <Image src="/images/admission-cell-navbar.png" alt="Wizard-Tech Admission Cell" width={1600} height={290} unoptimized style={{width:208,height:"auto"}}/>
+ )}</a>
 }
 export function Partner(){return <a className="btn" href="#enquiry">Become a Partner <ArrowUpRight size={18}/></a>}
 function ContactActions(){
